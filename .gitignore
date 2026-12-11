@@ -1,0 +1,19 @@
+# Documentación interna, actas legales, fuentes originales y archivos editables
+docs/
+/docs
+
+# Vercel
+.vercel
+
+# Dependencias y logs
+node_modules/
+*.log
+.env
+.env.*
+
+# Archivos de sistema y editores
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
